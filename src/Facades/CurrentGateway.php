@@ -3,9 +3,10 @@
 namespace JJSoftwareLtd\CurrentGateway\Facades;
 
 use Illuminate\Support\Facades\Facade;
+use JJSoftwareLtd\CurrentGateway\CurrentGatewayBase;
 
 /**
- * @see \JJSoftwareLtd\CurrentGateway\CurrentGatewayBase
+ * @see CurrentGatewayBase
  */
 class CurrentGateway extends Facade
 {

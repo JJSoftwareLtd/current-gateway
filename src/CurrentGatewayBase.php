@@ -3,6 +3,7 @@
 namespace JJSoftwareLtd\CurrentGateway;
 
 use Carbon\Carbon;
+use Illuminate\Http\Client\PendingRequest;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 
@@ -71,7 +72,7 @@ class CurrentGatewayBase
         return $this;
     }
 
-    public function getBaseHttp(): \Illuminate\Http\Client\PendingRequest
+    public function getBaseHttp(): PendingRequest
     {
         return Http::withHeaders([
             'X-SUBDOMAIN' => $this->subdomain,
