@@ -2,6 +2,10 @@
 
 All notable changes to `current-gateway` will be documented in this file.
 
+## v1.13 - 2026-12-15
+
+Adds Laravel 13 support while retaining the Laravel 9–12 runtime constraints. Includes HTTP authentication, pagination and error handling tests.
+
 ## v1.10.1 - 2023-08-31
 
 ### What's Changed
